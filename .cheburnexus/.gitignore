@@ -1,0 +1,6 @@
+*.local.json
+*.local.jsonl
+pipeline/state.json
+pipeline/log.jsonl
+pipeline/history/
+pipeline/skill/

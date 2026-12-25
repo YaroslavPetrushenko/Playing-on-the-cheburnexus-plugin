@@ -1,0 +1,24 @@
+{
+  "ProjectRoot": "Assets",
+  "Excludes": [
+    "Plugins",
+    "TextMesh Pro",
+    "Library",
+    "PackageCache"
+  ],
+  "Suppressions": [],
+  "RulesFile": null,
+  "FeaturePrefix": null,
+  "SharedFeatures": [
+    "Common",
+    "Utils",
+    "Shared"
+  ],
+  "PreprocessorSymbols": [],
+  "ProjectNamespacePrefixes": [],
+  "StrongSignals": {
+    "BaseClasses": []
+  },
+  "HistoryMaxCommits": null,
+  "HistoryMaxAgeDays": null
+}

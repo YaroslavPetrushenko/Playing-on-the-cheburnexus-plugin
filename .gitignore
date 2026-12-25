@@ -136,3 +136,9 @@ crashlytics-build.properties
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+.claude/settings.local.json
+
+# Local Unity project: do not publish project files or assets
+/[Aa]ssets/
+/[Pp]ackages/
+/[Pp]roject[Ss]ettings/

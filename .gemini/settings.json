@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "cheburnexus": {
+      "command": "C:/Users/petry/AppData/Local/Drevo/ArchitectureAnalyzer/mcp/win-x64/analyzer-mcp.exe",
+      "args": [],
+      "env": {
+        "PROJECT_ROOT": "E:/DEV/Unity/Playing-on-the-cheburnexus-plugin",
+        "AA_STANDALONE": "0",
+        "AA_TOOL_PROFILE": "unity"
+      }
+    }
+  }
+}
